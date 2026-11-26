@@ -1,0 +1,16 @@
+{
+  "total_idat_pairs": 16,
+  "qc_pass_samples": 15,
+  "qc_fail_samples": 1,
+  "failed_sample_ids": [
+    "QC_FAIL_01"
+  ],
+  "total_cpg_probes": 1600,
+  "control_clock_mae_yrs": 0.88,
+  "control_clock_pearson_r": 0.9979,
+  "mean_eaa_healthy_yrs": -0.0,
+  "mean_eaa_accelerated_yrs": 9.11,
+  "mean_eaa_oncology_yrs": 8.54,
+  "mannwhitney_eaa_pval": 0.00216,
+  "total_cnv_segments_detected": 11
+}

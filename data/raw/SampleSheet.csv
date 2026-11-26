@@ -1,0 +1,25 @@
+[Header]
+Investigator Name,Denis Ulko
+Project Name,Infinium_EPIC_Aging_Oncology_Cohort
+Experiment Name,iScan_BeadChip_Run_01
+Assay,Infinium MethylationEPIC v2.0
+Scanner,Illumina iScan System
+
+[Data]
+Sample_Name,Sample_Group,Chronological_Age,Sex,Sentrix_ID,Sentrix_Position
+CTRL_01,Healthy_Control,28,F,207419580042,R01C01
+CTRL_02,Healthy_Control,36,M,207419580042,R02C01
+CTRL_03,Healthy_Control,44,F,207419580042,R03C01
+CTRL_04,Healthy_Control,52,M,207419580042,R04C01
+CTRL_05,Healthy_Control,61,F,207419580042,R05C01
+CTRL_06,Healthy_Control,69,M,207419580042,R06C01
+AGING_01,Accelerated_Aging,39,M,207419580042,R07C01
+AGING_02,Accelerated_Aging,47,F,207419580042,R08C01
+AGING_03,Accelerated_Aging,55,M,207419580043,R01C01
+AGING_04,Accelerated_Aging,62,F,207419580043,R02C01
+AGING_05,Accelerated_Aging,49,M,207419580043,R03C01
+TUMOR_01,Oncology_Cohort,58,M,207419580043,R04C01
+TUMOR_02,Oncology_Cohort,46,F,207419580043,R05C01
+TUMOR_03,Oncology_Cohort,64,M,207419580043,R06C01
+TUMOR_04,Oncology_Cohort,53,F,207419580043,R07C01
+QC_FAIL_01,QC_Failed_Chip,50,M,207419580043,R08C01
